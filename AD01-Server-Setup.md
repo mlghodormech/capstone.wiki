@@ -24,3 +24,18 @@
 I personally prefer Google Chrome over Internet Explorer, so I installed that. 
 * Within Server Manager, go to "Local Server"
 * Click "on" next to "IE Enhanced Security Configuration", and set "Administrators" to be off. 
+* Open Internet Explorer, search Google Chrome and download and install it. 
+
+# Configure Active Directory
+* Within Server Manager, click "Manage" and "Add Roles and Features" Follow through the wizard, and install the "Active Directory Domain Services" role. Accept any additional features that it suggests. Restart the destination server automatically if required. 
+* Once complete, close the window. In the top left, there is a flag icon. Click that and click where it says "Promote this server to a domain controller" 
+* Select "Add a new forest" and set the root domain name. For me, I set it to be `cal.local` and click next. 
+* Enter the Directory Services Restore Mode password. This is used in case you lose access. It's best practice to use a different and secure password, typically a long one. 
+* Complete the install wizard and then click "Install." It will likely restart. 
+* Log back in with the Administrator account. 
+* Within Server Manager, click "Tools" and "Active Directory Users and Computers" 
+* Expand the domain, and click "Users"
+* Create two new users, one that will be a general user account, and another that will be an Administrator account. I created `cal` and `cal-adm` and set the passwords for each, and unchecked "User must change password at next logon" since I will be using these accounts. 
+* Double click the admin account, and click the "Member of" tab. 
+* Click add, and type in "Domain Admins" and hit ok. Hit "OK" to close the window and apply the changes. 
+* Log out, and then log back in as the newly created admin account. 
