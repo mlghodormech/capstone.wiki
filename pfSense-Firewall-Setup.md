@@ -1,5 +1,5 @@
 # Set up the VM
-* Download the most recent version of pfSense (here)[https://www.pfsense.org/download/]
+* Download the most recent version of pfSense [here](https://www.pfsense.org/download/)
 * In VMWare Workstation, create a new VM. 
 * Select "Typical" for the configuration type and click next
 * For the operating system, select "Installer disc image file (iso):", browse to and select the pfSense ISO and click next. 
