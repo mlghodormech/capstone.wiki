@@ -1,6 +1,6 @@
 # Virtual Machine Creation
 
-* Download Windows Server 2019 ISO from (here)[https://www.microsoft.com/en-us/evalcenter/evaluate-windows-server-2019]
+* Download Windows Server 2019 ISO from [here](https://www.microsoft.com/en-us/evalcenter/evaluate-windows-server-2019)
 * Since VMWare Workstation uses "Easy Install," which can sometimes give some issues, we can use "I will install the operating system later" and click next
 * Set the guest operating system to be "Microsoft Windows" version "Windows Server 2019" 
 * Set the name and location of the VM. For my uses, I named the machine `AD01-CAL`
