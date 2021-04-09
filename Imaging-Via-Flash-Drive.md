@@ -53,7 +53,7 @@ Rufus is a free and Open Source tool to apply an ISO file to a flash drive or di
 
 ![Rufus Confirm Wipe](https://github.com/mlghodormech/capstone/wiki/Screenshots/FD2.4.png?raw=true)
 
-11) AOnce it is complete, the status will show "READY" with a green background, and you will be safe to eject the drive. 
+11) Once it is complete, the status will show "READY" with a green background, and you will be safe to eject the drive. 
 
 ## Installing Windows
 
