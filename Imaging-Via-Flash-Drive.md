@@ -25,10 +25,37 @@ Windows provides an easy tool to create a flash drive with the Windows 10 Operat
 
 !["Select a USB flash drive" Page](https://github.com/mlghodormech/capstone/wiki/Screenshots/FD1.5.png?raw=true)
 
-8) The tool will now download Windows 10 and install it to the flash drive. When it completes, it will say "Your USB Flash drive is ready" and you can click "Finish." The tool will clean itself up, and then end. 
+8) The tool will now download Windows 10 and install it to the flash drive. When it completes, it will say "Your USB Flash drive is ready" and you can click "Finish." The tool will clean itself up, and then end. You can safely eject the flash drive now. 
 
 
-## RUFUS
+## Rufus
+Rufus is a free and Open Source tool to apply an ISO file to a flash drive or disk. Some may prefer it over the Windows Media Creation Tool, as there are tools to make custom windows ISOs (See[WIM Witch](https://msendpointmgr.com/wim-witch/) or other similar tools). You can download it from [here](https://rufus.ie/en_US/)
+
+1) Download your ISO from your source, such as Microsoft directly or using a tool such as WIM Witch. You can download an ISO using the [Windows Media Creation Tool](https://github.com/mlghodormech/capstone/wiki/Imaging-Via-Flash-Drive#windows-media-creation-tool)
+2) Open Rufus on your computer. You will see a screen like the below:
+
+![Rufus Program at launch](https://github.com/mlghodormech/capstone/wiki/Screenshots/FD2.1.png?raw=true)
+
+3) If your flash drive wasn't already selected, you can select it in the first drop down menu. 
+4) Since we are installing Windows 10 with an ISO file, we want to keep the "Boot selection" option at "Disk or ISO image (Please select)." To the right of that is a "Select" button. Press that, and browse for the Windows ISO file you previously created. 
+5) The display will change a bit to show some new options. 
+
+![Rufus Program after uploading the Windows ISO file](https://github.com/mlghodormech/capstone/wiki/Screenshots/FD2.2.png?raw=true)
+
+6) For "Image option," we will keep it at the default "Standard Windows installation." The other option "Windows To Go" is a version of Windows that is entirely run off a flash drive, and in versions after Windows 10 2004, it is no longer supported. However, if you need to use that for a specific use case, there is some documentation available [here](https://docs.microsoft.com/en-us/windows/deployment/planning/windows-to-go-overview)
+7) For "Partition Scheme" and "Target system," what we fill it will depend on what type of system we are planning to install Windows on. The partition scheme of "MBR: or "Master Boot Record" is used for devices that only operate on Basic Input / Output System (BIOS) devices. Devices that support this method are typically a bit older, and is sometimes refered to as "Legacy." GUID Patition Table, or "GPT" is what most newer machines will use, as it has compatiablity for using massive drives as boot devices (while MBR can't go above around 2TB). Select the one that your machines use. 
+8) We can safely ignore "Show advanced drive properties," but they are listed below in case you have a need for them. 
+
+![Rufus' Advanced Drive Properties](https://github.com/mlghodormech/capstone/wiki/Screenshots/FD2.3.png?raw=true)
+
+9) Under "Format Options," we can set information for the Flash Drive itself, such as the Name. Mostly everything here can be left at the defaults. 
+10) Once all this information is filled out to your needs, and the "Status" shows as "READY," you can click start. It will prompt you to agree that all data on the drive will be deleted. 
+
+![Rufus Confirm Wipe](https://github.com/mlghodormech/capstone/wiki/Screenshots/FD2.4.png?raw=true)
+
+11) AOnce it is complete, the status will show "READY" with a green background, and you will be safe to eject the drive. 
+
+## Installing Windows
 
 # Software Deployment
 
