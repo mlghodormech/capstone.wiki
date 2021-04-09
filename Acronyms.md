@@ -8,3 +8,12 @@
 | OU           | Organizational Unit in AD |
 | SC           | Software Center | 
 | TS           | Task Sequence within SCCM |
+| TOS          | Terms of Service|
+| CPU          | Central Processing Unit |
+| MBR          | Master Boot Record |
+| BIOS         | Basic Input / Output System|
+| OS           | Operating System |
+| GPT          | GUID Partition Table |
+| MB           | Megabyte |
+| GB           | Gigabyte |
+| TB           | Terabyte |
