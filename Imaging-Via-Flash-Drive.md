@@ -25,7 +25,7 @@ Windows provides an easy tool to create a flash drive with the Windows 10 Operat
 
 !["Select a USB flash drive" Page](https://github.com/mlghodormech/capstone/wiki/Screenshots/FD1.5.png?raw=true)
 
-8) The tool will now download Windows 10 and install it to the flash drive. 
+8) The tool will now download Windows 10 and install it to the flash drive. When it completes, it will say "Your USB Flash drive is ready" and you can click "Finish." The tool will clean itself up, and then end. 
 
 
 ## RUFUS
