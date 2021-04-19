@@ -39,3 +39,34 @@ I personally prefer Google Chrome over Internet Explorer, so I installed that.
 * Double click the admin account, and click the "Member of" tab. 
 * Click add, and type in "Domain Admins" and hit ok. Hit "OK" to close the window and apply the changes. 
 * Log out, and then log back in as the newly created admin account. 
+
+
+# Setting up DHCP
+
+DHCP is used to automatically assign IPs to devices that join the domain. This makes it a bit easier, so that we don't need to  assign an IP for each device. 
+
+1) Click "Manage" and then "Add roles and features"
+2) Click next, and then "Role-based or feature-based installation and click next
+3) Select the AD server from the pool. 
+4) Click "DHCP Server." Accept anything else it prompts you to install. 
+5) We don't need to add any features
+6) Click next, and then install. 
+7) Once it installs, there should be a notification that says "Complete DHCP configuration" so click that
+8) Set the user credentials, and then commit. 
+9) Open the DHCP tool from "Tools"
+10) Expand the AD server
+11) Right click IPv4 and click "New scope" 
+12) Name the scope. I named mine "VMs"
+13) Set the start and end IP address. I set my info to the below:
+```yaml
+Start IP Address: 10.0.0.50
+End IP Address: 10.0.0.100
+Length: 24
+Subnet mask: 255.255.255.0
+```
+14) We don't need any exclusions, so that can be skipped. 
+15) Set the lease duration. Since these will be mostly Virtual Machines for me, I am going to set it to 1 day. 
+16) Custoimize the settings
+17) Set the gateway to the gateway of the network, for me was `10.0.0.1`
+18) DNS should already be set, but make sure it is. 
+19) We do not have any WINS servers for now, so just apply the scope now and click "Finish"
