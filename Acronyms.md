@@ -17,3 +17,5 @@
 | MB           | Megabyte |
 | GB           | Gigabyte |
 | TB           | Terabyte |
+| UAC          | User Account Control |
+| WIM          | Windows Imaging Format |
