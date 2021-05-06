@@ -1,12 +1,14 @@
+# General Acronyms
+
 | Phrase       | Definition |
 |--------------|------------|
 | SCCM         | System Center Configuration Manager|
-| MECM         | Microsoft Endpoint Configuration Manager (renamed from SCCM) | 
+| MECM         | Microsoft Endpoint Configuration Manager (renamed from SCCM) |  
 | VM           | Virtual Machine |
 | AD           | Active Directory |
 | ADUC         | Active Directory Users and Computers |
 | OU           | Organizational Unit in AD |
-| SC           | Software Center | 
+| SC           | Software Center |  
 | TS           | Task Sequence within SCCM |
 | TOS          | Terms of Service|
 | CPU          | Central Processing Unit |

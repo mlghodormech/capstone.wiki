@@ -1,10 +1,10 @@
-Welcome to Cal's Capstone Wiki! 
+# Windows Deployment - A Comparison of Strategies  
 
-# Background
+## Background
 
-# Acknowledgements 
+## Acknowledgements  
 
-# Tools Used
+## Tools Used
 
 ## Table of Contents
 
