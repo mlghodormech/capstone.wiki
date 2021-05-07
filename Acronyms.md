@@ -2,25 +2,27 @@
 
 | Phrase       | Definition |
 |--------------|------------|
-| SCCM         | System Center Configuration Manager|
-| MECM         | Microsoft Endpoint Configuration Manager (renamed from SCCM) |  
-| VM           | Virtual Machine |
 | AD           | Active Directory |
 | ADUC         | Active Directory Users and Computers |
-| OU           | Organizational Unit in AD |
-| SC           | Software Center |  
-| TS           | Task Sequence within SCCM |
-| TOS          | Terms of Service|
+| BIOS         | Basic Input / Output System |
 | CPU          | Central Processing Unit |
-| MBR          | Master Boot Record |
-| BIOS         | Basic Input / Output System|
-| OS           | Operating System |
+| FQDN         | Fully Qualified Domain Name |  
+| GB           | Gigabyte |
 | GPT          | GUID Partition Table |
 | MB           | Megabyte |
-| GB           | Gigabyte |
-| TB           | Terabyte |
-| UAC          | User Account Control |
-| WIM          | Windows Imaging Format |
-| USMT         | User State Migration Tool |
+| MBR          | Master Boot Record |
+| MECM         | Microsoft Endpoint Configuration Manager (renamed from SCCM) |
 | OOBE         | Out of Box Experience |  
+| OS           | Operating System |
+| OU           | Organizational Unit in AD |
+| SC           | Software Center |  
+| SCCM         | System Center Configuration Manager |
+| SPN          | Service Principal Name |
+| TB           | Terabyte |
+| TOS          | Terms of Service|  
+| TS           | Task Sequence within SCCM |
+| UAC          | User Account Control |
 | UNC          | Univeral Naming Convention |
+| USMT         | User State Migration Tool |
+| VM           | Virtual Machine |
+| WIM          | Windows Imaging Format |
