@@ -12,7 +12,7 @@
 8) Click the network adapter, and change its connection type to "Bridged"
 9) Click add, and then add another network adapter  
 10) On that network adapter, change the connection to custom, and select whichever "VMnet" is marked as "Host-only." In my case, it was `VMnet1`
-11 Click finish to create and power on the new virtual machine
+11) Click finish to create and power on the new virtual machine
 
 ## Setup the Firewall
 
