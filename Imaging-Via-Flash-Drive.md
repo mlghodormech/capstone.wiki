@@ -62,8 +62,65 @@ Rufus is a free and Open Source tool to apply an ISO file to a flash drive or di
 
 ## Installing Windows
 
+Regardless of which method you used to create your Windows Installer flash drive, the install process will be mostly the same.  
+
+I will note, however, that my testing is in a virtual machine, which sometimes is a bit different. I try to include bits that may be different on other devices!  
+
+1) Connect the flash drive to your device with a USB device.  
+2) Start to boot the device.  
+3) Most devices will have a key to press while it is booting to get into BIOS.  At least on Dell computers, it is F12 or the DEL key, and I have seen others with the ENTER key.  
+4) When prompted, go into the BIOS settings. If you are using a UEFI image, you will need to disable something called "Secure Boot." This will allow the device to boot to external USB drives.  
+
+**NOTE: I would suggest turning this back on after the fact, to help avoid possible issues with security later on!**
+
+5) Exit while saving changes if necessary.  
+6) You may need to press the same key as before.  Once prompted, select your USB device. Depending on the type of device, it may show in several different ways. If you are using a device that is BIOS compaitable, you will want to select the "Legacy" version of the USB drive, while if the machine is UEFI compatiable, you will want to select that option.  
+7) It will show some Windows icons and loading screens as it preps to install the OS. Eventually, you will be prompted to select your language and other preferences. By default, everything is set to English and US, but you can change it here. Once that is ready, click next.  
+8) Click the "Install Now" button.  
+9) You may be prompted to enter in an activation key. If you have one, enter it in here. If you don't, or have a server that manages Windows activation, click "I don't have a product key" to move on.  
+10) Depending on the ISO you have, you may be prompted to select a version to install. For this, I am going to do "Windows 10 Pro"
+11) Then click "Next" and then accept the license terms.  
+12) You will then be prompted to decide which type of installation you want. "Upgrade" is used when you already have an OS and want to switch your versions. "Custom" is when you don't already have an OS, or want to start from scratch. We will be doing custom. 
+13) Select the drive you want the OS to be installed to. Once you click next, it will start to install Windows.  
+14) After that runs, you will be brought through a process called "Out of Box Experience," or OOBE. You will first be prompted to select your region, so select where you are located and click "Yes."  
+15) Then, select keyboard layout.  
+16) If you like to use multiple layouts, you can add one. Otherwise, click "Skip"  
+17) If your device does not have an Ethernet cord currently hooked to it, it may ask you to connect to a wifi network.  
+18) Select how you would like to set it up. Since we are going to join it to a domain, we are gonna do "Setup for an organization"  
+19) If you use a Microsoft account, you can sign in here. If you just use an OnSite Active Directory server, select "Domain join instead" in the lower left hand corner.  
+20) Give the user a name. I set mine to be ADM, since this will be the local admin account after we join it to the domain.  
+21) Set its password. The best bet is to set it to something secure, but one that you will remember.  
+22) Confirm your password, and then answer the security questions.  
+23) Read through the privacy settings and determine what you would like to have on or off. Typically, I disable everything.  
+24) If you would like to use Cortana, Windows' digital assistant, you can choose to do so here. If not, click "Not now." You will have the option to enable it later if you decide otherwise.  
+25) It will go through some loading, and then bring you to your Desktop.  
+
+The OS is installed. However, if this is in a workplace enviroment, you are not yet joined to the domain.  
+
+1) Click on the Folder icon on the bottom task bar to open File Explorer.  
+2) Right click "This PC" and select "Properties"
+3) You will see some info about the machine, as well as a button for "Rename this PC." However, I suggest scrolling down and selecting "Rename this PC (advanced)" as it will also allow you to join it to the domain all at once.  
+4) Click "Change"  
+5) Rename the computer if you would like to. Something memorable like {YOURNAME}-{DEVICE} is good, like "CAL-LAPTOP"  
+6) Click on the "Domain" radio button under "Member of" and enter in your domain. In my case, this is `cal.local`  
+7) It may prompt you to login with Domain Admin credentials. If you do not have that, you may need to have your IT office do this part.  
+8) Click ok, and then you will get a message that you will need to restart the computer. Go ahead and do so, and then you will be joined to the domain and can login as a domain user.  
+
 ## Software Deployment
+
+Now that the Operating System is installed, you may want to install programs that you use. There is a variety of ways to do this, such as going to the source of the application, downloading it, and then running the file and following its install method. Otherwise, in an Enterprise enviroment, you may want to use something called a "Script" to do so. Scripts are basically a file that has each line represent a step. Each of those steps does something different, like changing the directory, to launching a file. We will use this method below.  
+
+1) Get your scripts from your source. I have some basic examples located in my [Github Repository here.](https://github.com/mlghodormech/capstone/tree/master/Flash%20Drive/Scripts) You will need the program installers for each, or can just use them as an example to make your own. I have all of these scripts on my Network Share, as well as the programs needed, so I am copying those to my machine.  
+2) Find the script you want to run, right click it, and select "Run as administrator"
+3) If you ran a script that installs programs "Silently" you will not see any specific prompts or windows appear as it installs. If it is not being installed silently, you will be walked through each step of the Install Wizards. Silent installs may be better for installing things in the background, or to easily include things like license keys.  
 
 ## Pros
 
+* Ease of use for one off installs
+* Not very expensive (just have to pay for the device, flash drive, and licenses.)
+
 ## Cons
+
+* Can have security concenrs
+* Does not automatically join to a domain
+* Does not add any specific software
