@@ -23,3 +23,4 @@
 | WIM          | Windows Imaging Format |
 | USMT         | User State Migration Tool |
 | OOBE         | Out of Box Experience |  
+| UNC          | Univeral Naming Convention |
