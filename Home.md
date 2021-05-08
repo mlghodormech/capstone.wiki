@@ -1,11 +1,5 @@
 # Windows Deployment - A Comparison of Strategies  
 
-## Background
-
-## Acknowledgements  
-
-## Tools Used
-
 ## Table of Contents
 
 <details>
