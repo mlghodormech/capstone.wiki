@@ -6,7 +6,7 @@
 2) Since VMWare Workstation uses "Easy Install," which can sometimes give some issues, we can use "I will install the operating system later" and click next
 3) Set the guest operating system to be "Microsoft Windows" version "Windows Server 2019"  
 4) Set the name and location of the VM. For my uses, I named the machine `AD01-CAL`
-5) The default settings for the disk capacity is fine.  
+5) The default settings for the disk capacity are fine.  
 6) Customize the hardware, and set the Custom VMNet to be the same as the second port on the pfSense firewall.  
 7) Right-click the newly created VM, and click "CD/DVD (SATA)." There, select "Use ISO image file" and set it to be the Windows Server 2019 ISO.  
 
@@ -42,12 +42,12 @@ I personally prefer Google Chrome over Internet Explorer, so I installed that.
 9) Expand the domain, and click "Users"
 10) Create two new users, one that will be a general user account, and another that will be an Administrator account. I created `cal` and `cal-adm` and set the passwords for each, and unchecked "User must change password at next logon" since I will be using these accounts.  
 11) Double click the admin account, and click the "Member of" tab.  
-12) Click add, and type in "Domain Admins" and hit ok. Hit "OK" to close the window and apply the changes.  
+12) Click Add, and type in "Domain Admins" and hit ok. Hit "OK" to close the window and apply the changes.  
 13) Log out, and then log back in as the newly created admin account.  
 
 ## Setting up DHCP
 
-DHCP is used to automatically assign IPs to devices that join the domain. This makes it a bit easier, so that we don't need to  assign an IP for each device.  
+DHCP is used to automatically assign IPs to devices that join the domain. This makes it a bit easier so that we don't need to assign an IP for each device.  
 
 1) Click "Manage" and then "Add roles and features"
 2) Click next, and then "Role-based or feature-based installation and click next
@@ -59,7 +59,7 @@ DHCP is used to automatically assign IPs to devices that join the domain. This m
 8) Set the user credentials, and then commit.  
 9) Open the DHCP tool from "Tools"
 10) Expand the AD server
-11) Right click IPv4 and click "New scope"  
+11) Right-click IPv4 and click "New scope"  
 12) Name the scope. I named mine "VMs"
 13) Set the start and end IP address. I set my info to the below:
 
@@ -72,7 +72,7 @@ Subnet mask: 255.255.255.0
 
 14) We don't need any exclusions, so that can be skipped.  
 15) Set the lease duration. Since these will be mostly Virtual Machines for me, I am going to set it to 1 day.  
-16) Custoimize the settings
+16) Customize the settings
 17) Set the gateway to the gateway of the network, for me was `10.0.0.1`
 18) DNS should already be set, but make sure it is.  
-19) We do not have any WINS servers for now, so just apply the scope now and click "Finish"  
+19) We do not have any WINS servers, for now, so just apply the scope now and click "Finish"  
