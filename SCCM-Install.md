@@ -68,7 +68,7 @@ Letter: G
 4) Log out of Windows and then back in.  
 5) Mount the MECM ISO to the computer. If you have the ISO, you can just right-click it in Windows and click "Mount" or you can install it to a Flash Drive or CD.  
 6) Open up a command prompt, and then browse to the Disk Drive. You can do this by entering `cd -d {LETTER}\` where {LETTER} is the letter of your disk drive.  
-7) Enter `.\SMSSETUP\BIN\X64\extadsch.exe` to run a simple program that expands the schema of AD. This basically gives it more classes, attributes,and more, which are what some tools look at to determine settings.  
+7) Enter `.\SMSSETUP\BIN\X64\extadsch.exe` to run a simple program that expands the schema of AD. This basically gives it more classes, attributes, and more, which are what some tools look at to determine settings.  
 8) On the AD server, open the Server Manager and click Tools, then click "ADSI Edit"  
 9) Expand the folder for your domain, and then find "CN=System"  
 10) Right-click that, then select "New > Object"
@@ -321,7 +321,7 @@ PXE Boot is what MECM will use to Network Boot. You have to enable it in the sys
 2) Expand the "Operating Systems" folder, and select "Task Sequences"  
 3) In the top toolbar, select "Create Task Sequence"  
 4) Select what type of task sequence you want to create. If this is just your first one to deploy windows to a machine, use "Install an existing image package" and click next.  
-5) Name the Task Sequence. It might be best to name it what it is installing, similar to the WIM. For mine, I named it `0 Windows 10 Enterprise EVAL`, with the "0" first so that it is at the top of the list when we go to boot via PXE.  
+5) Name the Task Sequence. It might be best to name what it is installing, similar to the WIM. For mine, I named it `0 Windows 10 Enterprise EVAL`, with the "0" first so that it is at the top of the list when we go to boot via PXE.  
 6) Add a description
 7) Add a boot image. This will depend on the architecture of the machine it is intended to be installed on. Click next
 8) Browse for the Image Package that you would like to use. If it has multiple versions accessible to it, you can select a specific version to install.  
